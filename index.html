@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tools & Technologies</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .ppt-slide {
+                @apply relative w-[1280px] h-[720px] mx-auto overflow-hidden shadow-2xl;
+                background-color: #FFFEF0;
+                color: #1E293B;
+            }
+            .text-gold {
+                color: #D4AF37;
+            }
+            .bg-gold {
+                background-color: #D4AF37;
+            }
+            .border-gold {
+                border-color: #D4AF37;
+            }
+            .font-hero {
+                font-family: 'Playfair Display', serif;
+            }
+            .font-header {
+                font-family: 'Cormorant Garamond', serif;
+            }
+            .font-sub {
+                font-family: 'Lora', serif;
+            }
+            .font-number {
+                font-family: 'Cinzel', serif;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="ppt-slide flex">
+        <div class="w-[40%] bg-[#1E293B] text-[#FFFEF0] p-[80px] flex flex-col justify-center">
+            <h2 class="font-header text-6xl mb-8 leading-none">Tools &amp;<br /><span
+                    class="text-[#D4AF37]">Technologies</span></h2>
+            <p class="font-body text-xl opacity-80 leading-relaxed">
+                Essential tools and platforms that power modern data science workflows and analytics capabilities.
+            </p>
+        </div>
+        <div class="w-[60%] p-[80px] flex flex-col justify-center relative">
+            <div class="absolute left-[80px] top-[10%] bottom-[10%] w-px bg-gray-300"></div>
+            <!-- Item 1 -->
+            <div class="relative pl-12 mb-10">
+                <div class="absolute left-[-6px] top-1 w-3 h-3 bg-[#D4AF37] rounded-full ring-4 ring-[#FFFEF0]"></div>
+                <div class="font-number text-lg text-[#D4AF37] mb-2">PROGRAMMING LANGUAGES</div>
+                <h4 class="font-sub text-2xl font-bold text-[#1E293B] mb-2">Core Languages</h4>
+                <p class="font-body text-xl text-gray-600">Python • R • SQL</p>
+            </div>
+            <!-- Item 2 -->
+            <div class="relative pl-12 mb-10">
+                <div class="absolute left-[-6px] top-1 w-3 h-3 bg-[#1E293B] rounded-full ring-4 ring-[#FFFEF0]"></div>
+                <div class="font-number text-lg text-gray-400 mb-2">LIBRARIES & FRAMEWORKS</div>
+                <h4 class="font-sub text-2xl font-bold text-[#1E293B] mb-2">Data Processing</h4>
+                <p class="font-body text-xl text-gray-600">Pandas • NumPy • Scikit-learn • TensorFlow</p>
+            </div>
+            <!-- Item 3 -->
+            <div class="relative pl-12 mb-10">
+                <div
+                    class="absolute left-[-6px] top-1 w-3 h-3 border-2 border-[#1E293B] bg-white rounded-full ring-4 ring-[#FFFEF0]">
+                </div>
+                <div class="font-number text-lg text-gray-400 mb-2">VISUALIZATION TOOLS</div>
+                <h4 class="font-sub text-2xl font-bold text-[#1E293B] mb-2">Data Presentation</h4>
+                <p class="font-body text-xl text-gray-600">Tableau • Power BI • Matplotlib</p>
+            </div>
+            <!-- Item 4 -->
+            <div class="relative pl-12">
+                <div
+                    class="absolute left-[-6px] top-1 w-3 h-3 border-2 border-[#D4AF37] bg-white rounded-full ring-4 ring-[#FFFEF0]">
+                </div>
+                <div class="font-number text-lg text-gray-400 mb-2">BIG DATA PLATFORMS</div>
+                <h4 class="font-sub text-2xl font-bold text-[#1E293B] mb-2">Scalable Infrastructure</h4>
+                <p class="font-body text-xl text-gray-600">Hadoop • Spark</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
